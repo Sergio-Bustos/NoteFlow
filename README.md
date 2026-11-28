@@ -315,6 +315,6 @@ Uso educativo. Todos los derechos reservados por el equipo de desarrollo.
 <div align="center">
   <span style="font-weight: 900; font-size: 1.1em;">"NoteFlow... la solución de tu desorden digital, próximamente en la web..."</span>
   <br>
-  Hecho con 💜 por el equipo NoteFlow · SENA 2025
+  Hecho con 💜 por el equipo NoteFlow · SENA
 </div>
 
